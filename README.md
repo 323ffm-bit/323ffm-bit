@@ -16,15 +16,18 @@ Selected Technical Work
 
 Chain Observer
 
-A standalone Python prototype for epistemic claim tracking.
+A standalone Python prototype for epistemic claim tracking and transformation integrity checks.
 
-The project explores structured claim records, source references, verification attestations, justified status transitions, unresolved conflicts, and append-only event history.
+The project explores structured claim records, source references, verification attestations, justified status transitions, transformation lineage, explicitly declared property checks, unresolved conflicts, and event history.
+
+Development history:
 
 - "Chain Observer — Original" (https://gist.github.com/323ffm-bit/65331acdb368201a82dd3ea811f0fac3)
 - "Chain Observer v1.1" (https://gist.github.com/323ffm-bit/2ab8309338d5c64922d6117491a25b80)
 - "Chain Observer v1.2" (https://gist.github.com/323ffm-bit/53109915e572145d36e56d45e97148b3)
+- "Chain Observer v1.3 — Current Repository" (https://github.com/323ffm-bit/chain-observer-v1-3)
 
-Current version: v1.2 — 15 tests.
+Current version: v1.3 — 31 tests.
 
 Background
 
