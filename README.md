@@ -1,8 +1,10 @@
-Robin S. — Independent AI Systems Research
+Robin S. — Independent AI Systems Research & Development
 
-Independent research and development focused on Human-AI Systems, systems thinking, and epistemic reliability.
+Independent, self-directed research and development at the intersection of Human-AI Systems, systems thinking, and epistemic reliability.
 
-My work explores how complex information can be represented, examined, and made more traceable in technical systems.
+My work focuses on how complex information can be structured, examined, traced, and evaluated within technical systems.
+
+I approach research through first-principles thinking, practical experimentation, iterative development, and critical examination of assumptions.
 
 Research Interests
 
@@ -10,33 +12,54 @@ Research Interests
 - AI Systems Research & Design
 - Systems Thinking
 - Epistemic Reliability
+- Information Provenance and Traceability
 - First-Principles Analysis
 
 Selected Technical Work
 
 Chain Observer
 
-A standalone Python prototype for epistemic claim tracking and transformation integrity checks.
+An independent line of development exploring structured claim tracking, transformation integrity, source references, and auditable event histories.
 
-The project explores structured claim records, source references, verification attestations, justified status transitions, transformation lineage, explicitly declared property checks, unresolved conflicts, and event history.
+The project focuses on making information changes and their relationships more explicit, traceable, and open to examination.
 
 Development history:
 
 - "Chain Observer — Original" (https://gist.github.com/323ffm-bit/65331acdb368201a82dd3ea811f0fac3)
 - "Chain Observer v1.1" (https://gist.github.com/323ffm-bit/2ab8309338d5c64922d6117491a25b80)
 - "Chain Observer v1.2" (https://gist.github.com/323ffm-bit/53109915e572145d36e56d45e97148b3)
-- "Chain Observer v1.3 — Current Repository" (https://github.com/323ffm-bit/chain-observer-v1-3)
+- "Chain Observer v1.3" (https://github.com/323ffm-bit/chain-observer-v1-3)
 
-Current version: v1.3 — 31 tests.
+Chain Observer — Project A
+
+A separate, bounded Python demonstrator building on the hardened V1.3 baseline.
+
+Project A explores explicit representations of claims, transformations, context relations, references, and auditable event histories.
+
+It emphasizes declared checks, traceable state transitions, and clearly defined technical limitations rather than claiming autonomous semantic understanding.
+
+"Explore Project A" (https://github.com/323ffm-bit/chain-observer-project-a)
+
+Working Approach
+
+Think. Build. Test. Improve.
+
+I combine systems thinking and practical observation with iterative implementation and critical review.
+
+I value transparent reasoning, reproducible checks, explicit limitations, and the distinction between evidence, interpretation, and conclusions.
+
+AI systems are part of my research and development process as active collaborative tools. Their contributions and limitations should be examined transparently rather than obscured.
 
 Background
 
-Independent, self-directed research and development. My professional background includes more than 20 years of practical experience in landscaping and horticulture, including supervisory responsibilities.
+My professional background includes more than 20 years of practical experience in landscaping and horticulture, including supervisory responsibilities.
 
-I approach technical questions through systems thinking, practical observation, and first-principles analysis.
+My technical research is self-directed and grounded in practical problem-solving, independent study, and first-principles analysis.
+
+I am interested in exchanging ideas with people working on reliable AI systems, human-AI collaboration, and the structural challenges of increasingly complex information systems.
 
 ---
 
-For research-related exchange and professional background:
+Research-related exchange and professional background:
 
-"LinkedIn" (https://www.linkedin.com/in/robin-schubert-423ab444b)
+"LinkedIn — Robin Schubert" (https://www.linkedin.com/in/robin-schubert-423ab444b)
