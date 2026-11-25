@@ -50,6 +50,11 @@ I value transparent reasoning, reproducible checks, explicit limitations, and th
 
 AI systems are part of my research and development process as active collaborative tools. Their contributions and limitations should be examined transparently rather than obscured.
 
+My research and development work is entirely self-directed and takes place alongside a full-time professional career and family life.
+
+Working primarily with mobile tools, I develop and examine ideas in the time available — through independent study, practical experimentation, iterative building, and critical review.
+
+The focus is not on how much time or equipment is available, but on the quality of the thinking, the work, and the evidence behind it.
 Background
 
 My professional background includes more than 20 years of practical experience in landscaping and horticulture, including supervisory responsibilities.
