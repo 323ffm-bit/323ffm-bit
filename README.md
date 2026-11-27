@@ -1,4 +1,4 @@
-Robin S. — Independent AI Systems Research & Development
+# Robin S. — Independent AI Systems Research & Development
 
 Independent, self-directed research and development at the intersection of Human-AI Systems, systems thinking, and epistemic reliability.
 
@@ -6,7 +6,7 @@ My work focuses on how complex information can be structured, examined, traced, 
 
 I approach research through first-principles thinking, practical experimentation, iterative development, and critical examination of assumptions.
 
-Research Interests
+## Research Interests
 
 - Human-AI Systems
 - AI Systems Research & Design
@@ -15,42 +15,44 @@ Research Interests
 - Information Provenance and Traceability
 - First-Principles Analysis
 
-Selected Technical Work
+## Selected Technical Work
 
-Chain Observer
+### Chain Observer
 
 An independent line of development exploring structured claim tracking, transformation integrity, source references, and auditable event histories.
 
 The project focuses on making information changes and their relationships more explicit, traceable, and open to examination.
 
-Development history:
+**Development history:**
 
-- "Chain Observer — Original" (https://gist.github.com/323ffm-bit/65331acdb368201a82dd3ea811f0fac3)
-- "Chain Observer v1.1" (https://gist.github.com/323ffm-bit/2ab8309338d5c64922d6117491a25b80)
-- "Chain Observer v1.2" (https://gist.github.com/323ffm-bit/53109915e572145d36e56d45e97148b3)
-- "Chain Observer v1.3" (https://github.com/323ffm-bit/chain-observer-v1-3)
+- [Chain Observer — Original](https://gist.github.com/323ffm-bit/65331acdb368201a82dd3ea811f0fac3) — Initial experimental prototype
+- [Chain Observer v1.1](https://gist.github.com/323ffm-bit/2ab8309338d5c64922d6117491a25b80)
+- [Chain Observer v1.2](https://gist.github.com/323ffm-bit/53109915e572145d36e56d45e97148b3)
+- [Chain Observer v1.3](https://github.com/323ffm-bit/chain-observer-v1-3)
 
-Chain Observer — Project A
+The successive versions reflect an iterative development process, extending the initial prototype with increasingly explicit mechanisms for tracking claims, transitions, and evidence-related properties.
 
-A separate, bounded Python demonstrator building on the hardened V1.3 baseline.
+### Chain Observer — Project A
+
+A separate, bounded Python demonstrator building on the hardened v1.3 baseline.
 
 Project A explores explicit representations of claims, transformations, context relations, references, and auditable event histories.
 
 It emphasizes declared checks, traceable state transitions, and clearly defined technical limitations rather than claiming autonomous semantic understanding.
 
-"Explore Project A" (https://github.com/323ffm-bit/chain-observer-project-a)
+[Explore Project A](https://github.com/323ffm-bit/chain-observer-project-a)
 
-Working Approach
+## Working Approach
 
-Think. Build. Test. Improve.
+**Think. Build. Test. Improve.**
 
 I combine systems thinking and practical observation with iterative implementation and critical review.
 
 I value transparent reasoning, reproducible checks, explicit limitations, and the distinction between evidence, interpretation, and conclusions.
 
-AI systems are part of my research and development process as active collaborative tools. Their contributions and limitations should be examined transparently rather than obscured.
+Human-AI collaboration is an integral part of my research and development process. AI systems contribute to implementation, examination, and critical review. Their respective contributions, limitations, and roles are treated transparently.
 
-Research in Practice
+## Research in Practice
 
 My research and development work is entirely self-directed and takes place alongside a full-time professional career and family life.
 
@@ -58,9 +60,9 @@ Working primarily with mobile tools, I develop and examine ideas in the time ava
 
 Progress may vary depending on available time and responsibilities. My focus remains on the quality of the thinking, the work, and the evidence behind it.
 
-Background
+## Background
 
-My professional background includes more than 20 years of practical experience in landscaping and horticulture, including supervisory responsibilities.
+My professional background includes around 20 years of practical experience in landscaping and horticulture, including supervisory and team coordination responsibilities.
 
 My technical research is self-directed and grounded in practical problem-solving, independent study, and first-principles analysis.
 
@@ -68,6 +70,6 @@ I am interested in exchanging ideas with people working on reliable AI systems, 
 
 ---
 
-Research-related exchange and professional background:
+**Research-related exchange and professional background:**
 
-"LinkedIn — Robin Schubert" (https://www.linkedin.com/in/robin-schubert-423ab444b)
+[LinkedIn — Robin Schubert](https://www.linkedin.com/in/robin-schubert-423ab444b)
