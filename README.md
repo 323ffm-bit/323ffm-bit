@@ -1,3 +1,17 @@
+ <p align="center">
+  <a href="./assets/Full.png">
+    <img src="./assets/Small.png"
+         alt="Robin S. — Independent AI Systems Research & Development"
+         width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/AI_Systems-Research-111827?style=flat-square&logo=openai&logoColor=22D3EE" alt="AI Systems Research">
+  <img src="https://img.shields.io/badge/Human--AI-Systems-111827?style=flat-square&logoColor=A78BFA" alt="Human-AI Systems">
+  <img src="https://img.shields.io/badge/Epistemic-Reliability-111827?style=flat-square&logoColor=22D3EE" alt="Epistemic Reliability">
+</p>
+
 # Robin S. — Independent AI Systems Research & Development
 
 Independent, self-directed research and development at the intersection of Human-AI Systems, systems thinking, and epistemic reliability.
@@ -62,7 +76,7 @@ Progress may vary depending on available time and responsibilities. My focus rem
 
 ## Background
 
-My professional background includes around 20 years of practical experience in landscaping and horticulture, including supervisory and team coordination responsibilities.
+My professional background includes around 19 years of practical experience in landscaping and horticulture, including supervisory and team coordination responsibilities.
 
 My technical research is self-directed and grounded in practical problem-solving, independent study, and first-principles analysis.
 
